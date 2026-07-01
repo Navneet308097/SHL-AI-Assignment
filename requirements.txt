@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langchain-groq
+python-dotenv
+pydantic
+requests
+beautifulsoup4
+lxml
+playwright
